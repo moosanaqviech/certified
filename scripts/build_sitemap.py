@@ -219,6 +219,7 @@ FREE_STEMS = {
 OPEN_COURSES = [
     "databricks-context-engineer-associate",
     "databricks-machine-learning-professional",
+    "aws-generative-ai-developer-professional",
 ]
 
 COURSES = OPEN_COURSES + list(FREE_STEMS)
