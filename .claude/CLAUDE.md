@@ -426,8 +426,10 @@ source free:true, not registered in gate.ts or _shared.mjs; gating it later
 means adding it to gate.ts and _shared.mjs, moving it from OPEN_COURSES to
 FREE_STEMS, narrowing every free list (exams, readiness quiz, hub
 FREE_CHAPTERS) and flipping the hub's SOURCES to free:false past the free
-unit. It has no pillar guide or blog cluster yet, so the catalog row links
-only "Am I ready?". Exam prefix `aip-practice-exam-NN.html` (01 to 05 unit
+unit. Its blog cluster has four posts (29 Nov 2026), listed in the AIP-C01
+block of blog/CONTENT_PLAN.md with five more queued, and the pillar guide
+blog/aws-generative-ai-developer-professional-aip-c01-certification-guide is
+linked from the catalog row ("Read the guide"). Exam prefix `aip-practice-exam-NN.html` (01 to 05 unit
 exams, 06 to 08 sealed mocks), course id `aws-aip`, catalog id
 `aws-aip-c01`. The guide says "Amazon Bedrock Prompt Flows": teach "Amazon
 Bedrock Flows" and name the old name once. Never borrow cast or systems

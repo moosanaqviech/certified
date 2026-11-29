@@ -228,6 +228,27 @@ modes in lower case. Link the course, `../practice/databricks-context-associate`
 | 10 | AWS disaster recovery strategies: backup and restore vs pilot light vs warm standby vs multi-site active/active (trade-off, chapter 39) | "pilot light vs warm standby" | Yes | blog/aws-disaster-recovery-strategies-pilot-light-warm-standby.html |
 | 11 | SQS vs SNS vs EventBridge vs Amazon MQ: picking the right AWS messaging service (trade-off, chapter 27; also DEA-C01) | "sqs vs sns vs eventbridge" | Yes | blog/sqs-vs-sns-vs-eventbridge-vs-amazon-mq.html |
 
+## AWS Certified Generative AI Developer - Professional (AIP-C01)
+
+Course complete (96 chapters, 5 unit exams, 3 mocks at the real exam's 2.4 minutes a question, free at
+launch). Facts from the official exam guide and exam page (checked 29 Nov 2026): 75 questions (65 scored,
+10 unscored), 180 minutes, scaled 750 of 1,000, compensatory, US$300, five domains 31/26/20/12/11, 20 task
+statements, 98 skills; out of scope: model training, advanced ML, data and feature engineering. Say
+"Amazon Bedrock Flows" (the guide's "Prompt Flows" named once). Link the course,
+`../practice/aws-aip-c01` and `../ready/aws-aip-c01` where they genuinely help.
+
+| Priority | Topic | Search Intent | Published | Filename |
+|---|---|---|---|---|
+| 1 | Complete AWS Generative AI Developer Professional (AIP-C01) certification guide (pillar) | "aws generative ai developer professional certification guide" | Yes | blog/aws-generative-ai-developer-professional-aip-c01-certification-guide.html |
+| 2 | AIP-C01 exam guide breakdown: five domains, weights and the 20 task statements | "AIP-C01 exam domains" | Yes | blog/aip-c01-exam-guide-domains-task-statements.html |
+| 3 | Study plan and prep time for the AWS Generative AI Developer Professional exam | "AIP-C01 study plan" / "how long to prepare" | Yes | blog/how-long-to-prepare-aws-generative-ai-developer-professional.html |
+| 4 | AWS AI Practitioner vs ML Engineer Associate vs GenAI Developer Professional: which AWS AI cert to take (cross-cert: AIF-C01, MLA-C02, AIP-C01) | "aws ai practitioner vs generative ai developer professional" | Yes | blog/aws-ai-practitioner-vs-ml-engineer-vs-generative-ai-developer-professional.html |
+| 5 | AWS Generative AI Developer Professional exam cost, format and question types (multiple response, unscored items, 2.4 minutes a question) | "what's on the AIP-C01 exam" | No | |
+| 6 | Choosing a vector store on AWS: Bedrock Knowledge Bases vs OpenSearch Service vs Aurora pgvector (trade-off, chapter 13) | "bedrock knowledge base vs opensearch vs pgvector" | No | |
+| 7 | Prompt caching vs semantic caching vs edge caching for GenAI on AWS (trade-off, chapter 76) | "bedrock prompt caching vs semantic caching" | No | |
+| 8 | Amazon Bedrock Guardrails policies explained for the AIP-C01 exam | "bedrock guardrails policies exam" | No | |
+| 9 | Is the AWS Generative AI Developer Professional certification worth it in 2026 | "is aws generative ai developer professional worth it" | No | |
+
 ## Microsoft Azure Fundamentals (AZ-900)
 
 | Priority | Topic | Search Intent | Published | Filename |
