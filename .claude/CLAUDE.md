@@ -344,7 +344,7 @@ exam when a unit ships.
 Terminology teaches the current product names (data profiling, Online
 Feature Stores, Declarative Automation Bundles) and names each guide-era
 name once, see the cert config.)
-In progress: AWS Certified Generative AI Developer - Professional (AIP-C01)
+Complete: AWS Certified Generative AI Developer - Professional (AIP-C01)
 (see curriculum-index-aws-aip-c01.md and cert-config-aws-aip-c01.md; the
 index is LOCKED on 28 Nov 2026 against the official exam guide pages: 5 units
 mirroring the five weighted domains (31/26/20/12/11, official), 20 modules
@@ -399,22 +399,39 @@ Evaluations, context overflow, API errors, prompt and retrieval
 troubleshooting), plus aip-practice-exam-04 (13 questions, 26 minutes,
 select-two on Ch 75, 80 and 83) and 05 (11 questions, 22 minutes,
 select-two on Ch 89 and 94); 96 unit-exam questions in all. Chapters 85 and
-96 point at exams 04 and 05. Still to come: the three sealed mocks, the
-practice hub, the readiness quiz and go-live wiring. No chapter shows "Coming soon" any more on the
-course home `aws-generative-ai-developer-professional/index.html`, whose
-Practice tab is disabled ("Soon") and which carries an exam facts notice in
-place of the mocks section. The root catalog carries an "In development"
-row (`cert-row--upcoming`, a "View the syllabus" link and no "Start learning"
-button, so build_catalog.py skips it). The course is in OPEN_COURSES in
-build_sitemap.py, so its home and live lessons are in the sitemap. Not yet
-in catalog.json, the footer, /pricing or /practice/; those land with the
-practice hub, when the row becomes a live row. Exam prefix
-`aip-practice-exam-NN.html` (01 to 05 unit exams, 06 to 08 sealed 65-question
-mocks), course id `aws-aip`, catalog id `aws-aip-c01`; unpriced, so the
-course home sets FREE_UNITS to 99 (every unit open, no unlock banner). The
-guide says "Amazon Bedrock Prompt Flows": teach "Amazon Bedrock Flows" and
-name the old name once. Never borrow cast or systems from Larkspur Mutual,
-the Context Engineer course's insurer.)
+96 point at exams 04 and 05. The three sealed full mocks are live too (28 Nov 2026):
+aip-practice-exam-06 to 08, 65 questions in 156 minutes (the real exam's
+2.4 minutes a question, the owner's decision), 75% practice target,
+20/17/13/8/7 by domain, five select-two items each, headers `/* QN · Ch NN
+- name · Skill x */`, their own scenarios (06 retail and banking, 07
+healthcare and public sector, 08 media, travel and manufacturing; never
+Tessera Mutual), chapters allocated so the three together reach all 96,
+listed in the course home's "Full-length mock exams" section; 291 questions
+in all. The mocks are a sealed pool: never reuse their questions in the
+unit exams and never draw them into drills. The practice hub is live at
+practice/aws-aip-c01 (see the practice hubs paragraph below), linked from
+the course home's Learn / Practice toggle, the root catalog row, the
+practice index and the footer's Practice column. A public readiness quiz
+lives at ready/aws-aip-c01 (12 new questions, five domains at the official
+31/26/20/12/11 weights, counts 4/3/2/2/1, scenarios reused from none of the
+eight exams and none at Tessera Mutual), linked from the catalog row's "Am
+I ready?". The course is content-complete and linked site-wide (28 Nov
+2026): a root catalog row with the "Live now" badge (96 chapters, 291
+questions, 3 mocks; rerun build_catalog.py when a count changes),
+catalog.json entry `aws-aip-c01` (never rename it), the footer's Courses
+and Practice columns, a free row on /pricing, and OPEN_COURSES in
+build_sitemap.py. It is FREE at launch, the owner's decision: every chapter
+in each exam's CHAPTERS.free, FREE_UNITS 99 on the course home, every hub
+source free:true, not registered in gate.ts or _shared.mjs; gating it later
+means adding it to gate.ts and _shared.mjs, moving it from OPEN_COURSES to
+FREE_STEMS, narrowing every free list (exams, readiness quiz, hub
+FREE_CHAPTERS) and flipping the hub's SOURCES to free:false past the free
+unit. It has no pillar guide or blog cluster yet, so the catalog row links
+only "Am I ready?". Exam prefix `aip-practice-exam-NN.html` (01 to 05 unit
+exams, 06 to 08 sealed mocks), course id `aws-aip`, catalog id
+`aws-aip-c01`. The guide says "Amazon Bedrock Prompt Flows": teach "Amazon
+Bedrock Flows" and name the old name once. Never borrow cast or systems
+from Larkspur Mutual, the Context Engineer course's insurer.)
 In progress: AWS Certified Solutions Architect Associate (SAA-C03) (see
 curriculum-index-aws-saa-c03.md and cert-config-aws-saa-c03.md; the index is
 LOCKED on 21 Oct 2026 against the official SAA-C03 exam guide PDF: 89
@@ -809,9 +826,9 @@ the course home. DE Associate, DE Professional, ML Associate, AWS DEA-C01
 (`practice/aws-mla-c02.html`), AWS AIF-C01 (`practice/aws-aif-c01.html`),
 AWS SAA-C03 (`practice/aws-saa-c03.html`), Context Engineer Associate
 (`practice/databricks-context-associate.html`), AWS CLF-C02
-(`practice/aws-clf-c02.html`) and ML Professional
-(`practice/databricks-ml-professional.html`) have hubs, so every live
-course has one.
+(`practice/aws-clf-c02.html`), ML Professional
+(`practice/databricks-ml-professional.html`) and AWS AIP-C01
+(`practice/aws-aip-c01.html`) have hubs, so every live course has one.
 The Associate hub's Full mock mode runs the course's sealed `mock-exam-NN.html`
 files as timed 90-minute sessions; the Professional hub runs its two sealed
 mocks (`mock-exam-01` and `02`: 59 questions, 120 minutes, sampled at the ten
@@ -898,7 +915,17 @@ from the unit exams. The guide publishes only section weights (44/44/12),
 so the unit weights 15/15/14/20/24/12 split each section by chapter count
 and the bars read "about N% of exam". Its course id is `ml-pro`, its pass
 target is 70 (our practice target; the guide publishes no cut score), and
-every source is free:true while the course is unpriced.
+every source is free:true while the course is unpriced. The AWS AIP-C01 hub is the CLF-C02
+clone in the same palette: it drills from the five unit exams
+(`aip-practice-exam-01` to `05`, tagged by each question's `Q# · Ch NN`
+header against the chapter ranges 1-28, 29-53, 54-72, 73-85, 86-96, one
+per domain), uses the three sealed mocks (`06` to `08`, 65 questions, 156
+minutes) as its mock pool, runs a weighted 12-question Readiness check from
+the unit exams, and its five bars carry the official 31/26/20/12/11
+weights, so they read "% of exam". Its course id is `aws-aip`, its pass
+target is 75 (our practice target; the real exam reports a scaled 750 of
+1,000), SEC_PER_Q is 144 (the real exam's pace), FREE_CHAPTERS is 1 to 96
+and every source is free:true while the course is unpriced.
 
 ## Author identity and trust pages
 
