@@ -192,6 +192,23 @@ Engineer course's insurer. The mocks never use the case-study company.
       question may hinge on them. Custom classification and entity
       recognition remain available (endpoints bill until deleted).
     Amazon Bedrock Flows was renamed from Prompt Flows at GA (Nov 2024).
+    Unit 2 checks (Nov 2026): Bedrock service tiers are Reserved, Priority,
+      Standard (default) and Flex, chosen per request with service_tier;
+      Reserved overflows to Standard; no prices or discounts in lessons.
+      Lambda's maximum function timeout is now 30 minutes (quotas page),
+      not 15: lessons say "30 minutes today" at most and no question
+      hinges on the figure. API Gateway REST APIs stream responses since
+      19 Nov 2025 (response transfer mode STREAM). SDK standard retry mode
+      (3 attempts, backoff with jitter, retry quota) is the default.
+      Amazon CodeGuru Security was discontinued 20 Nov 2025: pipelines use
+      Amazon Inspector code security. Amazon Q Developer (named in skill
+      2.5.4) closed to new accounts 15 May 2026; IDE plugins end support
+      30 Apr 2027; successor Kiro. Ch 51 states this once and no question
+      hinges on Q Developer. GPU instances on second-generation Outposts
+      racks are "coming soon": no question hinges on Outposts GPU types.
+      Agent Squad was formerly the Multi-Agent Orchestrator. AgentCore
+      Memory: short-term events plus long-term strategies (semantic,
+      summary, user preference, episodic).
 
 ## Source rules
 
