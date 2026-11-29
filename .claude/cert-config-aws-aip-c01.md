@@ -26,8 +26,10 @@ against the official exam guide).
     Time: 180 minutes
     Pace: 2.4 minutes per question (180 / 75), so a 65-question mock runs
       156 minutes. Unit exams use the house 2 minutes per question
-      (aip-practice-exam-01: 28 questions, 56 minutes); the mock pace is
-      still to be decided by the owner before the mocks ship.
+      (aip-practice-exam-01: 28 questions, 56 minutes). The full mocks run
+      at the real exam's pace, the owner's decision (28 Nov 2026): 65
+      questions in 156 minutes, and the practice hub's timed custom
+      sessions use 144 seconds a question to match.
     Pass threshold: scaled 750 of 1,000, compensatory (overall, not per
       domain). A scaled score is not a percentage: use 75% as our own
       practice target, labelled as our guidance; 85% or more on full mocks
