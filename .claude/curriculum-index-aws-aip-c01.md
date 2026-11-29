@@ -1,6 +1,6 @@
 # Curriculum Index: AWS Certified Generative AI Developer - Professional (AIP-C01)
 
-**Status:** DRAFT, built November 28, 2026 from the official exam guide. Chapter placement below is what the course home lists; the owner reviews and LOCKS it before Unit 1 is authored. Once locked, this file is the authoritative source for unit, module and chapter placement, and a conflicting request gets flagged with a one-line fix, not absorbed.
+**Status:** LOCKED November 28, 2026 by the owner (authoritative source for unit, module and chapter placement; conflicting requests get flagged with a one-line fix, not absorbed). Built the same day from the official exam guide pages. Module 1.1 (chapters 1 to 3) is live.
 **Exam version:** AIP-C01. The guide carries no version number or document history; the PDF's only date is its 2026 copyright line. Read on November 28, 2026.
 **Source of truth:** Official AWS exam guide:
 https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html
@@ -31,13 +31,13 @@ Every unit sits within two points of its official weight.
 
 ---
 
-## Case-study bookends (carried over from the October 2026 script draft, NOT yet locked)
+## Case-study bookends (locked with the index, 28 Nov 2026)
 
 **Company:** Tessera Mutual, an insurer whose claims volume surges when a wildfire or ice storm hits. Protagonist: Dana Okafor, the GenAI developer hired to build a claims assistant. Standalone to this course (no shared universe).
 
 Why it fits: regulated personal data from chapter 1 (Domain 3 threads through everything), policy documents that go stale dangerously (retrieval and vector store freshness), a legacy claims system to integrate with, an agent whose actions touch money and need human approval, two jurisdictions, and a surge night that multiplies cost and latency (Domain 4).
 
-**Open flag for the owner:** the Context Engineer Associate course already uses Larkspur Mutual, a property and casualty insurer, and the repo rule is never to reuse another course's company. Tessera is a different company but the same industry and the same "Mutual" name shape. Confirm Tessera or pick one of the alternatives discussed in October (airline disruption desk, aircraft maintenance copilot, game studio live-ops) before Chapter 1 is authored. Chapter titles and scopes below are company-neutral, so the choice changes no placement.
+**Note:** the Context Engineer Associate course uses Larkspur Mutual, also an insurer. The overlap was raised with the owner before the lock and Tessera was kept; chapters 1 to 3 are written at Tessera. Keep the two casts and systems separate: Tessera's story is the claims assistant, the storm surge and the four-team rollout, never Larkspur's.
 
 Each chapter opens with a case-file card (the situation and the decision the chapter answers) and closes with a decision card. Teaching cards are unchanged.
 

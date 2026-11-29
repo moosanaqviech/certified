@@ -1,8 +1,8 @@
 Cert Config: AWS Certified Generative AI Developer - Professional (AIP-C01)
 
 Per-certification settings so the frozen engine rules stay generic. Pairs with
-curriculum-index-aws-aip-c01.md (the chapter placement, DRAFT 28 Nov 2026,
-built from the official exam guide and awaiting the owner's lock).
+curriculum-index-aws-aip-c01.md (the chapter placement, LOCKED 28 Nov 2026
+against the official exam guide).
 
 ## Identity
 
@@ -77,8 +77,10 @@ written, teach the current name and state the guide's name once.
 
     NOT yet verified; check the current docs before the chapter that names
     each one, and record the result here:
-    The current name of Bedrock's evaluation feature (the guide says "Amazon
-      Bedrock Model Evaluations"), Ch 87.
+    Evaluations: the docs say "Amazon Bedrock evaluations" (model evaluation
+      jobs: automatic, model as a judge, human workers; RAG evaluations for
+      knowledge bases). The guide says "Amazon Bedrock Model Evaluations".
+      Checked 28 Nov 2026 for Ch 2; re-check for Ch 87.
     The guardrail policy names, Ch 54.
     The current Bedrock embedding model line-up (the guide names Amazon
       Titan embeddings), Ch 19.
@@ -140,16 +142,37 @@ Full five-variable blocks, ready to paste into a lesson's :root:
             --accent-glow: rgba(229,93,229,0.12);  --accent-ink: #1e051e;
 
 Trade-off lessons use their unit accent; the (TO) structure, not a distinct
-color, marks them.
+color, marks them. Lessons add two named colours for diagrams: --cool
+#9db4d6 (contrast) and --warm #f5c56b (caution, the second family).
 
 ## Case-study bookends
 
-Company: Tessera Mutual (protagonist Dana Okafor, building a GenAI claims
-assistant), carried over from the October 2026 script draft and NOT yet
-locked: see the open flag in the curriculum index about its overlap with
-Larkspur Mutual in the Context Engineer course. Every lesson opens with a
-case-file card and closes with a decision card; teaching cards are
-unchanged. The mocks never use the case-study company.
+Company: Tessera Mutual, an insurer (protagonist Dana Okafor, the GenAI
+developer building a claims assistant), locked with the index on 28 Nov
+2026. Every lesson opens with a case-file card and closes with a decision
+card; teaching cards are unchanged. Keep the cast and systems consistent:
+claims adjusters asking policy questions, claims that arrive with photos,
+policyholder personal data, two jurisdictions with their own data rules, a
+claims system that predates the cloud, a wildfire or ice storm surge, and
+(from Chapter 3) three more teams wanting assistants: underwriting, fraud
+and customer service. Never borrow from Larkspur Mutual, the Context
+Engineer course's insurer. The mocks never use the case-study company.
+
+## Facts settled while authoring
+
+    Generative AI Lens (publication date 19 Nov 2025): six lifecycle phases
+      (scoping, model selection, customization, development, deployment,
+      continuous improvement); scope is FMs on Amazon Bedrock or
+      customer-managed models on Amazon SageMaker AI. The WA Tool user guide
+      lists "Generative AI" in the Lens Catalog, while the lens's own page
+      still describes importing it as a custom lens from GitHub: lessons say
+      it is listed in the Lens Catalog and no question hinges on the import
+      route.
+    Bedrock inference names move fast (on-demand service tiers, a Reserved
+      tier, Provisioned Throughput, batch, cross-Region inference profiles
+      tied to a geography or global). Chapters 1 to 3 name only on-demand,
+      batch, cross-Region inference and Provisioned Throughput, with no
+      prices or discounts; re-check the tiers before Ch 36.
 
 ## Source rules
 
