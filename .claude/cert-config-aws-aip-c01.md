@@ -1,0 +1,170 @@
+Cert Config: AWS Certified Generative AI Developer - Professional (AIP-C01)
+
+Per-certification settings so the frozen engine rules stay generic. Pairs with
+curriculum-index-aws-aip-c01.md (the chapter placement, DRAFT 28 Nov 2026,
+built from the official exam guide and awaiting the owner's lock).
+
+## Identity
+
+    Badge text: "AWS GenAI Developer Professional"
+    Course folder: aws-generative-ai-developer-professional/
+    Course id: aws-aip (not yet registered in gate.ts or _shared.mjs; decide
+      the price and the free unit before Unit 1 ships). Catalog id, when the
+      course enters catalog.json: aws-aip-c01 (never rename it afterwards).
+    Difficulty: Professional (the first AWS Professional course)
+    Standard blurb: Bite-sized, visual lessons for the AWS Certified
+      Generative AI Developer - Professional exam, built to teach the
+      production judgment the exam rewards: grounding foundation models in
+      your data, wiring agents and APIs, and keeping the result safe,
+      governed, fast and affordable.
+    Exam guide version: AIP-C01. The guide has no version number or document
+      history; the PDF is dated only by its 2026 copyright line. Read from
+      the official pages on 28 Nov 2026.
+    Questions: 75 in all, 65 scored and 10 unscored (unidentified). Multiple
+      choice (one of four) and multiple response (two or more of five or
+      more, all required for credit).
+    Time: 180 minutes
+    Pace: 2.4 minutes per question (180 / 75), so a 65-question mock runs
+      156 minutes. This differs from the house 2 minutes; confirm it before
+      the first exam file ships.
+    Pass threshold: scaled 750 of 1,000, compensatory (overall, not per
+      domain). A scaled score is not a percentage: use 75% as our own
+      practice target, labelled as our guidance; 85% or more on full mocks
+      is the recommended readiness bar.
+    Cost: USD 300
+    Delivery: Pearson VUE test center or online proctored. English,
+      Japanese, Korean and Simplified Chinese.
+    Prerequisite: none required. Recommended: 2 or more years building
+      production applications on AWS or with open-source technologies,
+      general AI/ML or data engineering experience, 1 year of hands-on GenAI
+      implementation.
+    Out of scope per the guide: model development and training, advanced ML
+      techniques, data engineering and feature engineering. Chapters 7 and 8
+      teach deploying and managing customized models, not training them.
+
+## File naming
+
+    Lessons: lesson-NN-name.html, numbered 01-96 per the curriculum index.
+    Practice exams: aip-practice-exam-NN.html. 01 to 05 are the unit exams,
+      06 to 08 the sealed full mocks.
+    All files live in aws-generative-ai-developer-professional/.
+
+## Terminology rules
+
+Current official names only. Where a name changed after the guide was
+written, teach the current name and state the guide's name once.
+
+    Verified 28 Nov 2026:
+    Flows: "Amazon Bedrock Flows". The guide says "Amazon Bedrock Prompt
+      Flows"; AWS renamed it at general availability on 22 Nov 2024. Say
+      "the guide's Prompt Flows" once, in Ch 28.
+    SageMaker: "Amazon SageMaker AI", as the guide writes it.
+    Transcription: "Amazon Transcribe" (Skill 1.3.2 says "AWS Transcribe",
+      which is a slip in the guide).
+    Guide spellings to keep: "Amazon Bedrock Knowledge Bases", "Amazon
+      Bedrock Guardrails", "Amazon Bedrock Prompt Management", "Amazon
+      Bedrock Data Automation", "Amazon Bedrock AgentCore", "Strands
+      Agents", "AWS Agent Squad", "Model Context Protocol (MCP)", "Amazon Q
+      Developer", "Amazon Bedrock Cross-Region Inference".
+
+    Repo-wide carry-overs (see .claude/CLAUDE.md):
+    Amazon SageMaker Model Monitor, Amazon SageMaker Clarify and Amazon
+      Augmented AI are all on this exam's in-scope list and all closed to
+      new customers. Name each status once and let no question hinge on
+      them; teach the practice (drift monitoring, subgroup analysis, human
+      review) instead.
+    "Amazon Quick" is the docs title the in-scope list also uses.
+
+    NOT yet verified; check the current docs before the chapter that names
+    each one, and record the result here:
+    The current name of Bedrock's evaluation feature (the guide says "Amazon
+      Bedrock Model Evaluations"), Ch 87.
+    The guardrail policy names, Ch 54.
+    The current Bedrock embedding model line-up (the guide names Amazon
+      Titan embeddings), Ch 19.
+    Whether "AWS Agent Squad" is still the current name and status, Ch 29.
+    "AWS Chatbot" and "Kiro" as they appear on the in-scope list.
+    Which Bedrock features the guide's "latency-optimized models" and
+      "prompt caching" map to today, Ch 76 and 77.
+
+## Recommended-vs-contrast stances
+
+Draft stances, each to be confirmed against the docs when its chapter is
+authored. They come from the guide's own framing, never from exam questions.
+
+    Managed first: Amazon Bedrock Knowledge Bases, Guardrails, Prompt
+      Management and Flows are the default; hand-built Lambda and Step
+      Functions equivalents are for the cases the managed feature cannot
+      express.
+    Model choice: the smallest model that meets the quality bar, with
+      cascading or routing for the hard queries. One large model for every
+      request is the contrast.
+    Safety: layered controls (pre-processing, guardrail, post-processing).
+      A system prompt alone is the contrast.
+    Grounding: retrieval plus verification before trusting an answer;
+      structured output enforced by schema, not by asking nicely.
+    Access: least privilege and private connectivity; broad model access
+      over the public internet is the contrast.
+    Evaluation: automated evaluation with a human sample and regression
+      gates before deployment. Spot checks by eye are the contrast.
+
+## Palette registry
+
+Course home keeps the shared home theme in AWS orange; gold (#d9a441) stays
+reserved for exams, and cerulean (#5aa9e6) stays clear.
+
+Per-UNIT lesson accents, at least 50 degrees of hue apart. 164 accents
+already ship, so every hue has a neighbour somewhere; none below matches a
+shipped accent exactly. Before each unit's first lesson, re-check against the
+lessons a learner meets next to it in THIS course. MLA-C02 and SAA-C03 moved
+to per-module bands once a unit passed about 20 chapters; Units 1 and 2 may
+want the same, decided when they are authored.
+
+    Unit 1  teal     #5de5cc  (hue 169)  retrieved knowledge flowing into the model.
+    Unit 2  indigo   #5d61e5  (hue 238)  wiring: APIs, agents and integration.
+    Unit 3  crimson  #e55d6f  (hue 352)  the stop signal: safety and governance.
+    Unit 4  lime     #aee55d  (hue 84)  efficiency, the green of a healthy dashboard.
+    Unit 5  magenta  #e55de5  (hue 300)  the examiner's mark: evaluation and diagnosis.
+
+Full five-variable blocks, ready to paste into a lesson's :root:
+
+    Unit 1  --bg: #06110f;  --bg-tint: #103730;  --accent: #5de5cc;
+            --accent-glow: rgba(93,229,204,0.12);  --accent-ink: #051e1a;
+    Unit 2  --bg: #060611;  --bg-tint: #101137;  --accent: #5d61e5;
+            --accent-glow: rgba(93,97,229,0.12);  --accent-ink: #05061e;
+    Unit 3  --bg: #110607;  --bg-tint: #371015;  --accent: #e55d6f;
+            --accent-glow: rgba(229,93,111,0.12);  --accent-ink: #1e0509;
+    Unit 4  --bg: #0d1106;  --bg-tint: #283710;  --accent: #aee55d;
+            --accent-glow: rgba(174,229,93,0.12);  --accent-ink: #141e05;
+    Unit 5  --bg: #110611;  --bg-tint: #371037;  --accent: #e55de5;
+            --accent-glow: rgba(229,93,229,0.12);  --accent-ink: #1e051e;
+
+Trade-off lessons use their unit accent; the (TO) structure, not a distinct
+color, marks them.
+
+## Case-study bookends
+
+Company: Tessera Mutual (protagonist Dana Okafor, building a GenAI claims
+assistant), carried over from the October 2026 script draft and NOT yet
+locked: see the open flag in the curriculum index about its overlap with
+Larkspur Mutual in the Context Engineer course. Every lesson opens with a
+case-file card and closes with a decision card; teaching cards are
+unchanged. The mocks never use the case-study company.
+
+## Source rules
+
+Every card and question traces to the official AIP-C01 exam guide (scope)
+plus official AWS documentation (behaviour, defaults, limits). No braindump
+content, no third-party question banks.
+
+    The guide's "for example" services are a floor, not a ceiling: a chapter
+    teaches the skill, using the named services where they are still the
+    current way to do it.
+
+    Egress: WebFetch reached docs.aws.amazon.com and aws.amazon.com on 28
+    Nov 2026. Never substitute recalled knowledge for a fetched page on a
+    versioned claim: Bedrock features, quotas, model line-ups and names
+    change month to month.
+
+    Domain weights are the official ones (31/26/20/12/11). Skill ids (1.1.1
+    to 5.2.5) are the guide's own.

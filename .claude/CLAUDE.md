@@ -344,6 +344,28 @@ exam when a unit ships.
 Terminology teaches the current product names (data profiling, Online
 Feature Stores, Declarative Automation Bundles) and names each guide-era
 name once, see the cert config.)
+In progress: AWS Certified Generative AI Developer - Professional (AIP-C01)
+(see curriculum-index-aws-aip-c01.md and cert-config-aws-aip-c01.md; the
+index is a DRAFT built on 28 Nov 2026 from the official exam guide pages and
+awaits the owner's lock: 5 units mirroring the five weighted domains
+(31/26/20/12/11, official), 20 modules mirroring the 20 task statements (the
+MLA-C02 three-level model) and 96 chapters covering all 98 guide skills (skill
+ids are the guide's own), 10 of them TO. The first AWS Professional course.
+Only the chapter catalog exists (28 Nov 2026): the course home
+`aws-generative-ai-developer-professional/index.html` lists every chapter as
+"Coming soon", its Practice tab is disabled ("Soon") and an exam facts notice
+stands in for the mocks section. The root catalog carries an "In development"
+row (`cert-row--upcoming`, a "View the syllabus" link and no "Start learning"
+button, so build_catalog.py skips it). Not yet in catalog.json, the footer,
+/pricing, /practice/ or the sitemap; those land with Unit 1, when the row
+becomes a live row. Exam prefix `aip-practice-exam-NN.html` (01 to 05 unit
+exams, 06 to 08 sealed 65-question mocks), course id `aws-aip`, catalog id
+`aws-aip-c01`; unpriced, so the course home sets FREE_UNITS to 99 (every unit
+open, no unlock banner). The guide says "Amazon Bedrock Prompt Flows": teach
+"Amazon Bedrock Flows" and name the old name once. Case study: Tessera Mutual
+from the October script draft, NOT locked, because Context Engineer's
+Larkspur Mutual is also an insurer; the owner confirms or swaps it before
+Chapter 1.)
 In progress: AWS Certified Solutions Architect Associate (SAA-C03) (see
 curriculum-index-aws-saa-c03.md and cert-config-aws-saa-c03.md; the index is
 LOCKED on 21 Oct 2026 against the official SAA-C03 exam guide PDF: 89
