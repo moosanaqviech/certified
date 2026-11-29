@@ -387,7 +387,20 @@ masking; 3.3 governance: model cards and lineage, source tracking,
 organizational policy, continuous monitoring; 3.4 transparency: traces,
 fairness evaluations, policy-compliant systems), plus aip-practice-exam-03
 (19 questions, 38 minutes, select-two items on Ch 58, 64 and 69); chapter
-72's NAV.next is aip-practice-exam-03. The other 24 chapters show "Coming soon" on the
+72's NAV.next is aip-practice-exam-03. Units 4 and 5 are live too (29 Nov 2026), so all 96
+chapters are live: chapters 73 to 85 in the lime Unit 4 palette (tokens, model
+tiering, capacity, 76 prompt vs semantic vs edge caching (TO), 77 latency vs
+cost (TO), retrieval performance, inference parameters, profiling,
+observability, invocation logs and anomalies, agent observability, vector
+store operations, failure modes) and 86 to 96 in the magenta Unit 5 palette
+(evaluation metrics, Bedrock evaluations and canaries, user feedback, quality
+gates, RAG evaluation, retrieval testing, agent evaluation with AgentCore
+Evaluations, context overflow, API errors, prompt and retrieval
+troubleshooting), plus aip-practice-exam-04 (13 questions, 26 minutes,
+select-two on Ch 75, 80 and 83) and 05 (11 questions, 22 minutes,
+select-two on Ch 89 and 94); 96 unit-exam questions in all. Chapters 85 and
+96 point at exams 04 and 05. Still to come: the three sealed mocks, the
+practice hub, the readiness quiz and go-live wiring. No chapter shows "Coming soon" any more on the
 course home `aws-generative-ai-developer-professional/index.html`, whose
 Practice tab is disabled ("Soon") and which carries an exam facts notice in
 place of the mocks section. The root catalog carries an "In development"

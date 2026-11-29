@@ -222,6 +222,19 @@ Engineer course's insurer. The mocks never use the case-study company.
       Clarify and Model Monitor are closed to new customers. Comprehend PII
       detection and custom classification are fine to teach; no lesson relies
       on its closed prompt safety classification.
+    Units 4 and 5 checks (Nov 2026): prompt caching uses cache checkpoints
+      (cachePoint in Converse), default TTL 5 minutes, 1 hour on select
+      models, cache reads billed lower; no prices in lessons.
+      Latency-optimized inference (performanceConfig latency optimized) is
+      in preview for select models: no question hinges on the model list.
+      CloudWatch AWS/Bedrock metrics include Invocations, InvocationLatency,
+      InvocationThrottles, InputTokenCount, OutputTokenCount,
+      TimeToFirstToken (streaming only) and EstimatedTPMQuotaUsage. RAG
+      evaluation: retrieve-only (context relevance, coverage) and
+      retrieve-and-generate (correctness, completeness, faithfulness,
+      citation precision and coverage); bring your own inference responses.
+      AgentCore Evaluations GA 31 Mar 2026 (goal success rate, tool
+      selection accuracy and more; online and on-demand).
 
 ## Source rules
 
