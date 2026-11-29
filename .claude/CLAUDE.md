@@ -352,21 +352,30 @@ mirroring the 20 task statements (the MLA-C02 three-level model) and 96
 chapters covering all 98 guide skills (skill ids are the guide's own), 10 of
 them TO. The first AWS Professional course, v2 template, one case-study
 company (Tessera Mutual, an insurer; protagonist Dana Okafor) bookending
-every lesson. Module 1.1 is live (28 Nov 2026): chapters 01 to 03 in the teal
-Unit 1 palette (01 architecture from business needs and constraints, 02
-proof of concept on Amazon Bedrock with playgrounds and evaluations, 03
-standard components, the Generative AI Lens and the AWS WA Tool), 10 cards
-each, every data-step element with an inline pointer-events:none. Chapter 03
-is the last live chapter, so its NAV.next is null until Chapter 04 ships:
-set it to lesson-04 then. The other 93 chapters show "Coming soon" on the
+every lesson. Unit 1 is live (28 Nov 2026): chapters 01 to 28 in the teal
+Unit 1 palette (Module 1.1 architecture and proof of concept, 01 to 03; 1.2
+model selection, switching, resilience, customized models and lifecycle, 04
+to 08; 1.3 data validation, multimodal pipelines, input formatting and
+quality, 09 to 12; 1.4 vector stores (13 TO), metadata, scale, enterprise
+sources and sync, 13 to 17; 1.5 chunking (18 TO), embeddings, hybrid search
+and reranking, query handling, function calling and MCP, 18 to 22; 1.6
+instruction frameworks, conversation context, prompt governance, prompt QA,
+refinement and Amazon Bedrock Flows, 23 to 28), every data-step element with
+an inline pointer-events:none, plus aip-practice-exam-01 (28 questions, one
+per chapter, 56 minutes at the house 2 minutes per question, 75% practice
+target, three select-two items on Ch 13, 20 and 25, CHAPTERS table with
+course "aws-aip" and free 1 to 28). Chapter 28 closes Unit 1, so its NAV.next
+is aip-practice-exam-01 ("Practice test"). validate.py requires every exam's
+CHAPTERS.list to mirror all chapters with a `file:` in UNITS, so regenerate
+the list in each live AIP exam when a unit ships. The other 68 chapters show "Coming soon" on the
 course home `aws-generative-ai-developer-professional/index.html`, whose
 Practice tab is disabled ("Soon") and which carries an exam facts notice in
 place of the mocks section. The root catalog carries an "In development"
 row (`cert-row--upcoming`, a "View the syllabus" link and no "Start learning"
 button, so build_catalog.py skips it). The course is in OPEN_COURSES in
 build_sitemap.py, so its home and live lessons are in the sitemap. Not yet
-in catalog.json, the footer, /pricing or /practice/; those land when Unit 1
-is complete and the row becomes a live row. Exam prefix
+in catalog.json, the footer, /pricing or /practice/; those land with the
+practice hub, when the row becomes a live row. Exam prefix
 `aip-practice-exam-NN.html` (01 to 05 unit exams, 06 to 08 sealed 65-question
 mocks), course id `aws-aip`, catalog id `aws-aip-c01`; unpriced, so the
 course home sets FREE_UNITS to 99 (every unit open, no unlock banner). The
