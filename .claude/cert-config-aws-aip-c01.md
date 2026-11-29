@@ -25,8 +25,9 @@ against the official exam guide).
       more, all required for credit).
     Time: 180 minutes
     Pace: 2.4 minutes per question (180 / 75), so a 65-question mock runs
-      156 minutes. This differs from the house 2 minutes; confirm it before
-      the first exam file ships.
+      156 minutes. Unit exams use the house 2 minutes per question
+      (aip-practice-exam-01: 28 questions, 56 minutes); the mock pace is
+      still to be decided by the owner before the mocks ship.
     Pass threshold: scaled 750 of 1,000, compensatory (overall, not per
       domain). A scaled score is not a percentage: use 75% as our own
       practice target, labelled as our guidance; 85% or more on full mocks
@@ -173,6 +174,24 @@ Engineer course's insurer. The mocks never use the case-study company.
       tied to a geography or global). Chapters 1 to 3 name only on-demand,
       batch, cross-Region inference and Provisioned Throughput, with no
       prices or discounts; re-check the tiers before Ch 36.
+    Knowledge bases (checked Nov 2026): a managed knowledge base runs the
+      vector storage for you and is the docs' recommended start; its
+      connectors are S3, SharePoint, Confluence, Google Drive, OneDrive and
+      Web Crawler, with daily, weekly or monthly sync. Its default chunking
+      is fixed-size, 300 tokens, 20% overlap, and it does not support
+      semantic chunking. S3 Vectors is a supported vector store; OpenSearch
+      Serverless NextGen collections do not yet work with the Retrieve API.
+      Hybrid search needs an OpenSearch Serverless store with a filterable
+      text field. Rerank models: Amazon Rerank 1.0 and Cohere Rerank 3.5.
+      Guardrails are not applied to retrieved knowledge base references.
+    Titan Text Embeddings V2: 256, 512 or 1,024 dimensions (default 1,024),
+      up to 8,192 tokens or 50,000 characters, English-optimized with
+      multilingual support (cross-language queries sub-optimal).
+    Amazon Comprehend topic modeling, event detection and prompt safety
+      classification are closed to new customers from 30 Apr 2026: no Unit 3
+      question may hinge on them. Custom classification and entity
+      recognition remain available (endpoints bill until deleted).
+    Amazon Bedrock Flows was renamed from Prompt Flows at GA (Nov 2024).
 
 ## Source rules
 
