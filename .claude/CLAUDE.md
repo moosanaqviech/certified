@@ -378,7 +378,16 @@ async (TO), streaming, resilient calls, 48 static vs dynamic routing (TO);
 Automation, 51 Amazon Q Developer (status named once, Kiro taught), 52
 agents vs Step Functions vs prompt chaining (TO), troubleshooting), plus
 aip-practice-exam-02 (25 questions, 50 minutes, select-two items on Ch 33,
-40 and 47); chapter 53's NAV.next is aip-practice-exam-02. The other 43 chapters show "Coming soon" on the
+40 and 47); chapter 53's NAV.next is aip-practice-exam-02. Unit 3 is live too (29 Nov 2026): chapters 54 to 72
+in the crimson Unit 3 palette (Module 3.1 safety: guardrail policies, custom
+moderation, toxicity and text-to-SQL, grounding, structured outputs, defense
+in depth, prompt injection; 3.2 data security: VPC endpoints, Lake
+Formation, 63 Comprehend vs Macie (TO), Bedrock privacy and retention,
+masking; 3.3 governance: model cards and lineage, source tracking,
+organizational policy, continuous monitoring; 3.4 transparency: traces,
+fairness evaluations, policy-compliant systems), plus aip-practice-exam-03
+(19 questions, 38 minutes, select-two items on Ch 58, 64 and 69); chapter
+72's NAV.next is aip-practice-exam-03. The other 24 chapters show "Coming soon" on the
 course home `aws-generative-ai-developer-professional/index.html`, whose
 Practice tab is disabled ("Soon") and which carries an exam facts notice in
 place of the mocks section. The root catalog carries an "In development"

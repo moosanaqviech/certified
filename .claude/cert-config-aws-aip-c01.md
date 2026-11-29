@@ -209,6 +209,19 @@ Engineer course's insurer. The mocks never use the case-study company.
       Agent Squad was formerly the Multi-Agent Orchestrator. AgentCore
       Memory: short-term events plus long-term strategies (semantic,
       summary, user preference, episodic).
+    Unit 3 checks (Nov 2026): with InvokeModel, the prompt attack filter
+      only evaluates content inside guardrail input tags. ApplyGuardrail
+      checks any text (source INPUT or OUTPUT) without a model call.
+      Structured outputs: outputConfig.textFormat json_schema in Converse,
+      or strict tool use; JSON Schema Draft 2020-12 subset, additionalProperties
+      false, select models. Bedrock does not train on or share prompts and
+      completions; a data retention mode setting (none for zero retention)
+      exists, and batch needs retention. Lineage is captured from Glue and
+      Redshift into Amazon SageMaker Catalog (formerly DataZone). Bias drift
+      is taught with paired-prompt evaluations and CloudWatch metrics, since
+      Clarify and Model Monitor are closed to new customers. Comprehend PII
+      detection and custom classification are fine to teach; no lesson relies
+      on its closed prompt safety classification.
 
 ## Source rules
 
