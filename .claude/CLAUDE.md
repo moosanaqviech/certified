@@ -367,7 +367,18 @@ target, three select-two items on Ch 13, 20 and 25, CHAPTERS table with
 course "aws-aip" and free 1 to 28). Chapter 28 closes Unit 1, so its NAV.next
 is aip-practice-exam-01 ("Practice test"). validate.py requires every exam's
 CHAPTERS.list to mirror all chapters with a `file:` in UNITS, so regenerate
-the list in each live AIP exam when a unit ships. The other 68 chapters show "Coming soon" on the
+the list in each live AIP exam when a unit ships. Unit 2 is live too (28 Nov 2026): chapters 29 to
+53 in the indigo Unit 2 palette (Module 2.1 agents: memory, ReAct, safeguards,
+multi-model, human in the loop, tools, 35 MCP on Lambda vs ECS (TO); 2.2
+deployment: 36 on-demand vs reserved vs SageMaker AI (TO), LLM containers,
+cascading; 2.3 integration: legacy systems, existing apps, federation,
+Outposts and Wavelength, CI/CD, GenAI gateway; 2.4 invocation: 45 sync vs
+async (TO), streaming, resilient calls, 48 static vs dynamic routing (TO);
+2.5 interfaces and tooling: Amplify AI kit and OpenAPI, Bedrock Data
+Automation, 51 Amazon Q Developer (status named once, Kiro taught), 52
+agents vs Step Functions vs prompt chaining (TO), troubleshooting), plus
+aip-practice-exam-02 (25 questions, 50 minutes, select-two items on Ch 33,
+40 and 47); chapter 53's NAV.next is aip-practice-exam-02. The other 43 chapters show "Coming soon" on the
 course home `aws-generative-ai-developer-professional/index.html`, whose
 Practice tab is disabled ("Soon") and which carries an exam facts notice in
 place of the mocks section. The root catalog carries an "In development"
